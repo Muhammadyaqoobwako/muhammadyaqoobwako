@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="55%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="180" rx="18" fill="url(#sky)"/>
+  <circle cx="720" cy="42" r="18" fill="#fde68a" opacity=".9"/>
+  <circle cx="720" cy="42" r="28" fill="#fde68a" opacity=".12"/>
+
+  <path d="M0 130 C120 118 210 142 330 128 C470 112 610 140 800 122 L800 180 L0 180 Z" fill="#1f2937"/>
+  <path d="M0 132 C120 120 210 144 330 130 C470 114 610 142 800 124" fill="none" stroke="#4b5563" stroke-width="3"/>
+  <g fill="#facc15">
+    <rect x="-100" y="151" width="90" height="7" rx="3">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1000 0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-100" y="151" width="90" height="7" rx="3">
+      <animateTransform attributeName="transform" type="translate" from="200 0" to="1200 0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-100" y="151" width="90" height="7" rx="3">
+      <animateTransform attributeName="transform" type="translate" from="400 0" to="1400 0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-320 0; 330 0; 900 0" keyTimes="0;0.48;1" dur="7s" repeatCount="indefinite"/>
+
+    <path d="M20 112 L38 92 Q43 86 52 86 L95 86 L120 104 L158 112 Q168 114 168 124 L168 133 L18 133 Q10 133 10 124 Q10 118 20 112 Z" fill="url(#body)" stroke="#fb923c" stroke-width="2"/>
+    <path d="M61 88 L92 88 L112 105 L51 105 Z" fill="url(#glass)" stroke="#fff" stroke-opacity=".7"/>
+    <path d="M97 89 L116 106 L139 107 L120 89 Z" fill="url(#glass)" stroke="#fff" stroke-opacity=".7"/>
+    <path d="M19 112 L44 112" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <rect x="142" y="111" width="17" height="7" rx="3" fill="#fef08a"/>
+
+    <g transform="translate(48 133)">
+      <circle r="16" fill="#111827" stroke="#9ca3af" stroke-width="4"/>
+      <circle r="7" fill="#d1d5db"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(137 133)">
+      <circle r="16" fill="#111827" stroke="#9ca3af" stroke-width="4"/>
+      <circle r="7" fill="#d1d5db"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
