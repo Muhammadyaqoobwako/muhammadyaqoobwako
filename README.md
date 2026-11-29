@@ -2,10 +2,6 @@
 
 Full-Stack Developer focused on MERN stack development, Node.js backend systems, CRM integrations, and cloud deployment.
 
-<p align="center">
-  <img src="./assets/car-animation.svg" alt="Animated sports car" width="100%" />
-</p>
-
 ## Skills
 
 - **Frontend:** React.js, JavaScript, HTML, CSS, Tailwind CSS
